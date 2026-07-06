@@ -118,39 +118,42 @@
             .facts h1 {
                 font-size: 2rem !important;
             }
+            
+            /* Product cards - better sizing */
             .product-sachet {
-                padding: 1rem 0.6rem !important;
+                padding: 1.2rem 0.8rem !important;
             }
             .product-sachet img {
-                max-height: 200px !important;
+                max-height: 220px !important;
                 width: 100%;
                 object-fit: contain;
             }
             .product-sachet h5 {
-                font-size: 0.95rem !important;
+                font-size: 1.05rem !important;
             }
             .product-sachet .price {
-                font-size: 1rem !important;
+                font-size: 1.1rem !important;
             }
-            /* FIX: Product buttons side by side on mobile */
             .product-sachet .btn-group-featured {
                 flex-direction: row !important;
                 width: 100%;
-                gap: 4px;
+                gap: 6px;
             }
             .product-sachet .btn-group-featured .btn {
                 width: 48% !important;
-                font-size: 0.65rem !important;
-                padding: 0.25rem 0.3rem !important;
+                font-size: 0.75rem !important;
+                padding: 0.4rem 0.5rem !important;
                 text-align: center;
                 display: inline-flex;
                 justify-content: center;
                 align-items: center;
-                gap: 3px;
+                gap: 4px;
+                border-radius: 4px !important;
             }
             .product-sachet .btn-group-featured .btn i {
-                font-size: 0.6rem;
+                font-size: 0.7rem;
             }
+            
             .featured-wrapper {
                 padding: 1.5rem 0.8rem !important;
             }
@@ -283,18 +286,31 @@
             .owl-carousel-item img {
                 height: 200px !important;
             }
-            .product-sachet img {
-                max-height: 160px !important;
+            
+            /* Product cards - perfect size on small screens */
+            .product-sachet {
+                padding: 1rem 0.6rem !important;
             }
-            /* FIX: Even smaller on extra small screens */
+            .product-sachet img {
+                max-height: 180px !important;
+            }
+            .product-sachet h5 {
+                font-size: 0.95rem !important;
+                margin-bottom: 0.3rem;
+            }
+            .product-sachet .price {
+                font-size: 1rem !important;
+                margin: 0.2rem 0 0.5rem;
+            }
             .product-sachet .btn-group-featured .btn {
-                font-size: 0.55rem !important;
-                padding: 0.2rem 0.2rem !important;
+                font-size: 0.7rem !important;
+                padding: 0.35rem 0.4rem !important;
+                border-radius: 4px !important;
             }
             .product-sachet .btn-group-featured .btn i {
-                font-size: 0.5rem;
-                margin-right: 2px;
+                font-size: 0.65rem;
             }
+            
             .scroll-item {
                 width: 150px !important;
             }
@@ -331,17 +347,6 @@
             .col-lg-4.col-md-6 {
                 padding-left: 0.35rem;
                 padding-right: 0.35rem;
-            }
-            .product-sachet {
-                padding: 0.8rem 0.4rem !important;
-            }
-            .product-sachet h5 {
-                font-size: 0.85rem !important;
-                margin-bottom: 0.2rem;
-            }
-            .product-sachet .price {
-                font-size: 0.9rem !important;
-                margin: 0.1rem 0 0.3rem;
             }
         }
 
@@ -399,6 +404,7 @@
             font-size: 0.8rem;
             padding: 0.35rem 0.9rem;
             flex: 0 1 auto;
+            border-radius: 4px !important;
         }
 
         .featured-wrapper {
