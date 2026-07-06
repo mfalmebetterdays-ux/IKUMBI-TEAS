@@ -132,15 +132,24 @@
             .product-sachet .price {
                 font-size: 1rem !important;
             }
+            /* FIX: Product buttons side by side on mobile */
             .product-sachet .btn-group-featured {
-                flex-direction: column;
+                flex-direction: row !important;
                 width: 100%;
                 gap: 4px;
             }
             .product-sachet .btn-group-featured .btn {
-                width: 100%;
-                font-size: 0.7rem !important;
-                padding: 0.3rem 0.5rem !important;
+                width: 48% !important;
+                font-size: 0.65rem !important;
+                padding: 0.25rem 0.3rem !important;
+                text-align: center;
+                display: inline-flex;
+                justify-content: center;
+                align-items: center;
+                gap: 3px;
+            }
+            .product-sachet .btn-group-featured .btn i {
+                font-size: 0.6rem;
             }
             .featured-wrapper {
                 padding: 1.5rem 0.8rem !important;
@@ -277,9 +286,14 @@
             .product-sachet img {
                 max-height: 160px !important;
             }
+            /* FIX: Even smaller on extra small screens */
             .product-sachet .btn-group-featured .btn {
-                font-size: 0.65rem !important;
-                padding: 0.25rem 0.4rem !important;
+                font-size: 0.55rem !important;
+                padding: 0.2rem 0.2rem !important;
+            }
+            .product-sachet .btn-group-featured .btn i {
+                font-size: 0.5rem;
+                margin-right: 2px;
             }
             .scroll-item {
                 width: 150px !important;
@@ -328,10 +342,6 @@
             .product-sachet .price {
                 font-size: 0.9rem !important;
                 margin: 0.1rem 0 0.3rem;
-            }
-            .product-sachet .btn-group-featured .btn {
-                font-size: 0.6rem !important;
-                padding: 0.2rem 0.3rem !important;
             }
         }
 
